@@ -8,11 +8,7 @@ I'm building my technical skills through hands-on labs, troubleshooting exercise
 
 Operating Systems: Windows, Ubuntu Linux
 
-Networking: TCP/IP, DNS, DHCP, IP addressing
-
 IT Support: Computer troubleshooting, hardware and software support
-
-Tools: GitHub, Command Line, Linux Terminal
 
 🔧 Current Projects
 
