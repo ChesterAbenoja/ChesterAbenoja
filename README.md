@@ -1,4 +1,4 @@
-## Hi there 👋
+Introduction to capabilities
 
 I'm a recent Network Security Technician graduate working toward a career in IT Support, Help Desk, and Network Technology.
 
